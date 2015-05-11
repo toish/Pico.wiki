@@ -18,3 +18,6 @@ Now run it with Pico by passing the path of that file you just made into the scr
 `$ pico ~/your/file/here`
 
 Congratulations! You made you're first Pico program, wasn't that hard was it?
+
+## Now what?
+Try reading the [Basics](https://github.com/toish/Pico/wiki/Basics) or maybe read the full documentation.
