@@ -1,6 +1,5 @@
 # Welcome to the Pico wiki!
-## Here you'll find the documentation that you can waste your time learning. <3
-
+Here you'll find the documentation that you can waste your time learning. <3
 ### Getting Started
 Installing Pico is easy, just run:
 
