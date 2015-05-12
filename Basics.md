@@ -1,4 +1,4 @@
-In Pico, there are two things you can edit though code, the output (what gets spit out at the end) and the tape. (it's worth looking into [turing machines](http://en.wikipedia.org/wiki/Turing_machine) and [brainfuck](http://en.wikipedia.org/wiki/Brainfuck) to get a good grasp of this concept) The tape is a infinetly long (kinda) list of cells, which contain a number. Initially, all cells contain the number zero, but you can change these programmatically, and create some rudimentary programs. For example, the following Pico program will out put "A":
+In Pico, there are two things you can edit through code, the output (what gets spit out at the end) and the tape. (it's worth looking into [turing machines](http://en.wikipedia.org/wiki/Turing_machine) and [brainfuck](http://en.wikipedia.org/wiki/Brainfuck) to get a good grasp of this concept) The tape is a infinetly long (kinda) list of cells, which contain a number. Initially, all cells contain the number zero, but you can change these programmatically, and create some rudimentary programs. For example, the following Pico program will out put "A":
 
 ```
 +6
